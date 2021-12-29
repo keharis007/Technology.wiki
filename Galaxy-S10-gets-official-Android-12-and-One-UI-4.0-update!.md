@@ -1,0 +1,6 @@
+Samsung has been on a roll over the last few days. Yesterday, the agency launched the Android 12-primarily based totally **[One UI 4.0](https://digg.com/@anand-verma)** solid replace to the Galaxy S20, Galaxy Note 20, and the Galaxy Z Fold 2. Today, the South Korean organization has launched the Android 12 solid replace to the Galaxy S10 collection in some markets.
+
+The Galaxy S10e, Galaxy S10, and the Galaxy S10+ have become the solid Android 12-primarily based totally One UI 4.zero replace in Germany. The new updates include firmware model G97xFXXUEGULB, and that they encompass the December 2021 protection patch that fixes numerous privateness and protection vulnerabilities.
+
+If you're a **[Galaxy S10](https://www.youtube.com/redirect?q=https://yourstorybuzz.com)** collection cellphone person in Germany, you may take a look at for the brand new replace through navigating to Settings » Software replace and tapping on Download and install. If you don’t need to watch for the OTA replace, you may additionally down load the cutting-edge firmware document in your tool from our firmware database and flash it manually.
+Samsung ought to launch the Android 12 replace to the Galaxy S10 collection in extra markets over the following couple of days. The agency can also launch the One UI 4.zero replace to the Galaxy Note 10 collection very soon.
