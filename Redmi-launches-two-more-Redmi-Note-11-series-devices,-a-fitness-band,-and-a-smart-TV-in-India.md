@@ -1,0 +1,14 @@
+After launching the [**Redmi Note 11**](https://moz.com/community/q/user/sheattck45) and Redmi Note 11S in global markets in advance this year, Xiaomi has now added the phone to Indian shores. Along with the 2 new Redmi Note eleven collection gadgets, the corporation has released the Redmi Smart Band Pro, and Redmi Smart TV X43 withinside the region. Here’s a short evaluate of the brand new Redmi gadgets.
+
+Redmi Note 11 & Redmi Note 11S
+The new Redmi Note 11 and Redmi Note 11S are, fortunately, the equal gadgets that released in a few global markets in advance this year. The normal Redmi Note 11 functions a 90Hz FHD+ AMOLED show, Qualcomm’s mid-variety Snapdragon 680 chip, a 5,000mAh battery with 33W speedy charging support, and a 50MP quad-digital digicam setup at the back.
+The Redmi Note 11S, on the opposite hand, is a MediaTek-primarily based totally device, and it functions the mid-variety Helio G96 SoC. Like the vanilla version, the Redmi Note 11S functions a 90Hz FHD+ AMOLED show and a 5,000mAh battery with 33W speedy charging support, however it comes with a higher 108MP quad-digital digicam setup. For greater information about the gadgets, take a look at out our preceding coverage.
+The Redmi Note 11 will pass on sale in India beginning February 11. It may be to be had in 3 RAM/garage configurations, with the 4GB+64GB version priced at ₹13,499, the 6GB+64GB version priced at ₹14,499, and the 6GB+128GB version priced at ₹15,999. The Redmi Note 11S will pass on sale beginning February 21 and it's going to additionally be to be had in 3 RAM/garage configurations. The base 6GB+64GB version may be to be had for ₹16,499, at the same time as the 6GB+128GB and 8GB+128GB fashions may be priced at ₹17,499 and ₹18,499, respectively. Both gadgets may be to be had thru Xiaomi’s website, Amazon.in, and offline retail shops.
+
+Redmi Smart Band Pro
+The new [**Redmi Smart Band Pro**](https://tieba.baidu.com/mo/q/checkurl?url=https://www.sheattack.com/) is an less costly health tracker that packs a square AMOLED show with Always-On show support, over one hundred ten exercise modes (together with three auto-detected modes and 14 water health modes), SpO2 tracking, and greater.
+The Redmi Smart Band Pro may be to be had for buy in India beginning February 14. The health band is priced at ₹three,999 and it is going to be to be had thru Xiaomi’s website, Amazon.in, and offline retail shops.
+
+Redmi Smart TV X43
+The Redmi Smart TV X43 is the modern-day addition to Redmi’s less costly [**Smart TV X Series**](https://amara.org/en/profiles/account/). As its call suggests, it’s the smallest of the bunch and functions a 43-inch 4K HDR panel. It runs Xiaomi’s PatchWall four primarily based totally on Android TV 10.
+The TV may be to be had for ₹28,999 thru Xiaomi’s website, Amazon.in, and offline retail shops beginning February 16. For greater data approximately the brand new gadgets, head over to Xiaomi’s website.
