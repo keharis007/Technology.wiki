@@ -1,0 +1,14 @@
+Last week, South Korean tech massive [**Samsung**](https://peatix.com/user/8429313/view) released its flagship smartphones, the Galaxy S22 collection, in India. Now, the information about a pre-reserving occasion have additionally been shared with the aid of using the organisation. The pre-reserving occasion is slated to be hung on Samsung Live in a count number of hours, and in the course of the occasion, clients may be capable of pre-ee-e book the smartphones withinside the collection – Galaxy S22 Ultra, Galaxy S22+ and Galaxy S22. Here’s the whole thing you want to recognize to pre-ee-e book your phone.
+Samsung Galaxy S22 collection pre-reserving occasion: When and where
+The pre-reserving occasion may be performed with the aid of using Samsung on Samsung Live, the organisation’s personal stay ecommerce platform. The occasion will start at 6 pm on Tuesday, February 22, and clients wishing to get their fingers on those gadgets in the course of the occasion might want to visit samsung.com.
+
+Customers pre-reserving the telephones in the course of this occasion may also be getting a few blessings in addition to distinctive gives for a constrained time period. The organisation stated that clients who pre-ee-e book the Samsung [**Galaxy S22 Ultra**](https://web.stanford.edu/cgi-bin/redirect?dest=http://inewstelegraph.com) in the course of the occasion or “until nighttime on February 22” may be eligible to get a Galaxy Watch4 at a price of Rs 2,999, rather than its typical price of Rs 26,999. Apart from this, they might additionally have an improve bonus of as much as Rs 8,000. Moreover, a few pick clients might additionally have the threat to get the Galaxy S22 Ultra cellphone in a constrained version present container along side unfastened Galaxy Buds2.
+
+Apart from that, clients who pre-ee-e book the Galaxy S22 in the course of this time body might be getting Galaxy Buds2 at no cost rather than the standard price of Rs 11,999, whilst additionally getting an improve bonus of as much as Rs 8,000.
+
+Samsung Galaxy S22 collection fee in India
+In India, the [**Galaxy S22**](https://mix.com/rajakumkar) will price clients Rs 72,999 for the 8GB/128GB version, whilst the 8GB/256GB version will set them lower back with the aid of using Rs 76,999. Both the fashions are to be had in Phantom Black, Phantom White and Green colorings.
+
+Meanwhile, the 8GB/128GB Galaxy S22+ version has been priced at Rs 84,999 and the 8GB/256GB version will price customers Rs 88,999. The colorings to be had are similar to Galaxy S22.
+
+The Galaxy S22 Ultra 12GB/256GB version to be had in Burgundy, Phantom Black and Phantom White colorings will price Rs 1,09,999, whilst the 12GB/512GB version, that is to be had in Burgundy and Phantom Black, will set customers lower back with the aid of using Rs 1,18,999.
