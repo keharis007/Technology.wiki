@@ -4,7 +4,7 @@ According to a Bloomberg file, the Cupertino-primarily based totally tech behemo
 
 According to the file, Apple intends to permit customers to alternate out their smartphones for brand spanking new fashions whilst new hardware is launched as a part of its deliberate hardware subscription programme.
 
-Furthermore, the file claims that the business enterprise is in inner discussions approximately tying the hardware subscription carrier to its AppleCare technical assist plans and Apple One bundles, which had been added in 2020 and permit customers to join quite a few Apple offerings which include TV+, Arcade, Music, Fitness+, and iCloud storage, amongst others.
+Furthermore, the file claims that the business enterprise is in inner discussions approximately tying the hardware subscription carrier to its AppleCare technical assist plans and [**Apple One**](https://amara.org/en/profiles/account/) bundles, which had been added in 2020 and permit customers to join quite a few Apple offerings which include TV+, Arcade, Music, Fitness+, and iCloud storage, amongst others.
 
 It is vital to word that Apple has been growing its hardware subscription carrier for a few time. However, plans to provide the carrier had been placed on preserve so one can expedite the business enterprise's 'Buy Now, Pay Later' initiative. The carrier is now deliberate to debut toward the stop of 2022 or early in 2023.
 
